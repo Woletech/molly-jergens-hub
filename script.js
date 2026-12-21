@@ -1,6 +1,6 @@
 // MOLLY JERGENS HUB LTD — starter interactions
 // Replace the email below with your official company email before launch.
-const COMPANY_EMAIL = "YOUR-EMAIL@example.com";
+const COMPANY_EMAIL = "adewoleadegbemiro7@gmail.com";
 
 const menuToggle = document.getElementById("menuToggle");
 const mainNav = document.getElementById("mainNav");
