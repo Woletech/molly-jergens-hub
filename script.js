@@ -37,6 +37,6 @@ document.getElementById("contactForm")?.addEventListener("submit", event => {
   );
 
   window.location.href =
-    `mailto:${COMPANY_EMAIL}?subject=${subject}&body=${body}`;
+    `mailto:${adewoleadegbemiro7@gmail.com}?subject=${subject}&body=${body}`;
 });
 
