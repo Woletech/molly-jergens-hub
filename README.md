@@ -10,15 +10,7 @@ A responsive, black/gold/white corporate website starter for a Nigerian company 
 - Media Centre with video-gallery placeholders
 - Contact enquiry form (opens the visitor's email application)
 - Responsive mobile navigation
-
-## Important before publishing
-1. Replace `YOUR-EMAIL@example.com` in `script.js` with the company's official email address.
-2. Replace sample/stock images with images you own or are licensed to use.
-3. Add verified business contact details, office address and social links.
-4. Only advertise products, properties and services that are genuinely available.
-5. The product cards are category previews, not a working shop. There is no checkout, payment processing, customer login, database or admin dashboard in this starter.
-6. The video panels are placeholders. To show a video, add a YouTube/Vimeo embed or integrate a video-storage service. Do not upload large videos directly into this static site repository.
-
+- 
 ## Deploy to Cloudflare Pages using GitHub
 1. Create a GitHub repository named `molly-jergens-hub`.
 2. Upload `index.html`, `styles.css`, `script.js`, and `README.md` to the repository root.
